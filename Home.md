@@ -1,7 +1,7 @@
 # **Welcome to the CSI-events-api wiki!**
 
 ### To retrieve events list:
-`_URL/events.php_`
+_`URL/events.php`_
 
 
 Returns JSON:
@@ -9,7 +9,7 @@ Returns JSON:
 
 
 ### To add new event: 
-`_URL/new.php?event=[event name]_`
+_`URL/new.php?event=[event name]`_
 
 
 Returns JSON:
@@ -17,7 +17,7 @@ Returns JSON:
 
 
 ### For attendance: 
-`_URL/attendance.php?reg=[registration number]&&event_id=[event id]_`
+_`URL/attendance.php?reg=[registration number]&&event_id=[event id]`_
 
 
 Returns JSON:
