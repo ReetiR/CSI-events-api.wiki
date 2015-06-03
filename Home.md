@@ -9,7 +9,7 @@ Returns JSON:
 
 
 ### To add new event: 
-_URL/new.php?event=<event name>_
+_URL/new.php?event=[event name]_
 
 
 Returns JSON:
@@ -17,7 +17,7 @@ Returns JSON:
 
 
 ### For attendance: 
-_URL/attendance.php?reg=<registration number>&&event_id=<event id>_
+_URL/attendance.php?reg=[registration number]&&event_id=[event id]_
 
 
 Returns JSON:
